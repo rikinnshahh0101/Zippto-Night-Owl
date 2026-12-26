@@ -1,0 +1,6 @@
+{
+  "name": "Zippto Night Owl Executive Analytics",
+  "description": "Executive decision-support dashboard for the Zippto Night Owl business case competition, evaluating midnight-to-4 AM delivery operations, unit economics, experiment results, and strategic scenarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
