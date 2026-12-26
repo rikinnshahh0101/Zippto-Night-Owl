@@ -7,7 +7,7 @@ interface FilterContextType {
   setCurrentPage: (page: PageId) => void;
   setCity: (city: CityFilter) => void;
   setDaypart: (daypart: DaypartFilter) => void;
-  setHOur: (hour: HourFilter) => void;
+  setHour: (hour: HourFilter) => void;
   setExperimentArm: (arm: ExperimentArmFilter) => void;
   setTimeWindow: (window: TimeWindowFilter) => void;
   resetFilters: () => void;
@@ -35,7 +35,7 @@ export const FilterProvider: React.FC<{ children: ReactNode }> = ({ children }) 
   const setTimeWindow = (timeWindow: TimeWindowFilter) => setFilters(prev => ({ ...prev, timeWindow }));
   const resetFilters = () => setFilters(defaultFilters);
 
-  const activeFilterCount = 
+  const activeFilterCount =
     (filters.city !== 'all' ? 1 : 0) +
     (filters.daypart !== 'all' ? 1 : 0) +
     (filters.hour !== 'all' ? 1 : 0) +
@@ -49,13 +49,13 @@ export const FilterProvider: React.FC<{ children: ReactNode }> = ({ children }) 
       setCurrentPage,
       setCity,
       setDaypart,
-      setHOur,
+      setHour,
       setExperimentArm,
       setTimeWindow,
       resetFilters,
-      activfilterCount
+      activeFilterCount
     }}>
-       {children}
+      {children}
     </FilterContext.Provider>
   );
 };
