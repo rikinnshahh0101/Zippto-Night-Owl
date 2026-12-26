@@ -1,4 +1,4 @@
-# V3.2.1 final decision summary
+# Final decision summary
 
 ## Consistent messages
 1. Blanket free delivery has a negative estimated contribution effect: total -₹7.47 per user over 8 weeks (Welch 95% CI: -₹13.77 to -₹1.16).
