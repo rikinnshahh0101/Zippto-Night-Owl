@@ -2,7 +2,7 @@
 
 **Project:** An 8-week analysis of late-night delivery economics, customer behaviour, and a free-delivery growth experiment.
 
-**Live dashboard:** https://zipptoanalyticsdash.ai.studio
+**Live dashboard:** [https://zipptoanalyticsdash.ai.studio](https://zipptoanalyticsdashboard.ai.studio)
 
 ## Repository contents
 
