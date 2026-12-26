@@ -8,14 +8,14 @@
 
 - `analysis/official/Official_12_Answers.md` — official 12-question answer summary.
 - `analysis/official/Official_12_Validation_Log.md` — validation status and caveats.
-- `analysis/v3_2_1/V3_2_1_Final_Decision_Summary.md` — decision recommendation and holdback design.
-- `analysis/v3_2_1/V3_2_1_Final_Validated_Findings.md` — final findings and limitations.
+- `analysis/final/Final_Decision_Summary.md` — decision recommendation and holdback design.
+- `analysis/final/Final_Validated_Findings.md` — final findings and limitations.
 - `dashboard/README.md` — live dashboard link and source packaging status.
 - `data/README.md` — data availability and redistribution note.
 
 ## Executive conclusion
 
-The analysis does not support unconditional expansion of the current night-delivery model. The V3.2.1 recommendation is to end the blanket night fee waiver for subsidised users in stages, with a randomised 10% holdback for four weeks as a safety monitor. Store consolidation, shorter hours, and shutting down night operations are not supported without verified avoidable-cost and demand-retention evidence.
+The analysis does not support unconditional expansion of the current night-delivery model. The final recommendation is to end the blanket night fee waiver for subsidised users in stages, with a randomised 10% holdback for four weeks as a safety monitor. Store consolidation, shorter hours, and shutting down night operations are not supported without verified avoidable-cost and demand-retention evidence.
 
 ## Important analytical caveats
 
