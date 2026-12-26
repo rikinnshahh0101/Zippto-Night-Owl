@@ -4,33 +4,31 @@
 
 **Live dashboard:** https://zipptoanalyticsdash.ai.studio
 
-## Project contents
+## Repository contents
 
-- `dashboard/` — dashboard source and setup information.
-- `analysis/official/` — the 12 official question answers, supporting SQL, validation notebook, and validation log.
-- `analysis/v3_2_1/` — final V3.2.1 decision summary, model and reporting audits, validated findings, experiment design, and scenario outputs.
+- `analysis/official/Official_12_Answers.md` — official 12-question answer summary.
+- `analysis/official/Official_12_Validation_Log.md` — validation status and caveats.
+- `analysis/v3_2_1/V3_2_1_Final_Decision_Summary.md` — decision recommendation and holdback design.
+- `analysis/v3_2_1/V3_2_1_Final_Validated_Findings.md` — final findings and limitations.
+- `dashboard/README.md` — live dashboard link and source packaging status.
 - `data/README.md` — data availability and redistribution note.
 
 ## Executive conclusion
 
-The analysis does not support unconditional expansion of the current night-delivery model. The recommended direction is a controlled redesign: focus on viable markets and operating windows, test changes with a holdback, and judge performance on fully allocated contribution rather than order growth alone. The V3.2.1 decision summary and audit documents contain the detailed assumptions, caveats, and sensitivity analysis.
+The analysis does not support unconditional expansion of the current night-delivery model. The V3.2.1 recommendation is to end the blanket night fee waiver for subsidised users in stages, with a randomised 10% holdback for four weeks as a safety monitor. Store consolidation, shorter hours, and shutting down night operations are not supported without verified avoidable-cost and demand-retention evidence.
 
-## Dashboard
+## Important analytical caveats
 
-The live dashboard is linked above. The source project is a React + TypeScript + Vite application. See `dashboard/README.md` for source packaging and setup details.
+- The experiment tests a fee waiver among users who already had night delivery. It does not establish the causal effect of launching night delivery.
+- Total-contribution evidence is weaker than night-only contribution evidence after multiplicity correction.
+- Customer backlash after fee withdrawal remains unmeasured.
+- Store and hour scenarios are assumption-dependent sensitivities, not forecasts or probabilities.
+- Failure to detect a statistically significant departure from equal store demand does not prove equal demand or prove that remaining stores can absorb displaced orders.
 
-## Analysis reproducibility
+## Data handling
 
-The official-answer and V3.2.1 folders include notebooks, SQL, scripts where included, requirements files, and validation notes. The original input dataset is intentionally not committed. Obtain it through the competition's authorized distribution channel and place it in the expected `input/` location described by the relevant analysis README before attempting a full rerun.
+The raw competition dataset and row-level derived extracts are not included. Reproduction requires the authorized competition dataset. See `data/README.md`.
 
-## Data and interpretation safeguards
+## Current repository status
 
-- Raw order-level data and original input archives are not redistributed in this repository.
-- The analysis distinguishes transaction contribution from contribution after store-level fixed costs.
-- Experiment findings apply to the tested free-delivery assignment among users with night availability; they do not, by themselves, establish the causal effect of launching night delivery.
-- Scenario outputs are assumption-dependent sensitivities, not forecasts or probabilities.
-- See the V3.2.1 model and reporting audits for limitations and metric definitions.
-
-## Submission status
-
-This repository contains the available final analysis artifacts. A separate CFO memo is not included in this version.
+This is an initial documentation commit containing the executive answer summary and final decision/findings documents. The complete dashboard source, executable SQL, notebooks, and supporting audit files have not yet been committed. The separate CFO memo is also not included in this version.
