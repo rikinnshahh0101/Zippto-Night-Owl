@@ -1,30 +1,7 @@
-# Zippto Night Owl Dashboard
+# Dashboard
 
-React, TypeScript and Vite executive analytics dashboard for the India AI Open Round 2 business case.
+Live dashboard: https://zipptoanalyticsdash.ai.studio
 
-## Run locally
+The dashboard is built with React, TypeScript, and Vite. The clean source bundle is being prepared separately; generated build output and AI Studio internal working artifacts are intentionally excluded.
 
-```bash
-npm install
-npm run dev
-```
-
-Create a production build with `npm run build`.
-
-## Dashboard sections
-
-- Executive Overview
-- City Economics
-- Hourly Performance
-- Experiment Analysis
-- Customer Insights
-- Strategic Scenarios
-- Methodology & Data
-
-The dashboard presents the official 12 business-question answers and the validated analytical findings documented in the repository's `analysis/` directory.
-
-## Data and interpretation
-
-The free-delivery experiment evaluates a delivery-fee waiver among users who already had night delivery available. It does not identify the causal effect of launching night delivery. Scenario outputs are assumption-dependent sensitivities, not forecasts or probabilities.
-
-Raw competition data and row-level derived extracts are not included in this repository.
+To run the source after extracting the project: install a compatible Node.js version, run `npm install`, then `npm run dev`. See the source project's README and package scripts for exact details.
