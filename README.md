@@ -10,7 +10,7 @@
 - `analysis/official/Official_12_Validation_Log.md` — validation status and caveats.
 - `analysis/final/Final_Decision_Summary.md` — decision recommendation and holdback design.
 - `analysis/final/Final_Validated_Findings.md` — final findings and limitations.
-- `dashboard/README.md` — live dashboard link and source packaging status.
+- `Dashboard/README.md` — live dashboard link and source packaging status.
 - `data/README.md` — data availability and redistribution note.
 
 ## Executive conclusion
